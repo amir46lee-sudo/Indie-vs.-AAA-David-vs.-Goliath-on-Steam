@@ -5,7 +5,7 @@ Do indie games get better reviews than big-budget AAA games, and what else separ
 
 ## Data
 - Steam games dataset from Kaggle (`games.csv`, 156,468 games; not stored in this repo).
-- SteamSpy API as the external source (planned, not added yet).
+- SteamSpy API as the external source (planned, Bruno; not added yet).
 
 ## How we define the groups
 - **Indie:** the game lists "Indie" as a genre.
@@ -24,8 +24,8 @@ Limits: there is no official AAA definition, "Indie" is self-declared, and the p
 2. Put `games.csv` in your Google Drive at `MyDrive/indie-vs-aaa/data/`.
 3. Choose Runtime, then Run all.
 
-## Tools
-Python, pandas, NumPy, SciPy, Matplotlib, Seaborn.
+## Tech stack
+Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, Google Colab.
 
 ## Team
 Amir and Bruno.
