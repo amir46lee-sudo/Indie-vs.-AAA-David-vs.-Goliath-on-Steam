@@ -17,7 +17,7 @@ Limits: there is no official AAA definition, "Indie" is self-declared, and the p
 ## Findings so far
 - **H1 (indie games score higher): not supported.** With 50+ reviews, the median share of positive reviews is 82.6% for Indie (n=20,750) and 83.1% for AAA (n=1,155), Mann-Whitney p=0.46.
 - **H2 (higher price does not mean higher rating): supported in practice.** All price/score correlations are between -0.14 and 0.13.
-- H3 (players and growth) and H4 (genres): in progress.
+- H3 (players and growth) and H4 (genres): in progress (Bruno).
 
 ## How to run
 1. Open `notebook_continued.ipynb` in Google Colab.
