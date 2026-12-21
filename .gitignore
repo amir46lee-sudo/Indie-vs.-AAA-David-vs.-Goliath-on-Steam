@@ -1,0 +1,4 @@
+data/steam_games.csv
+data/steam_clean.csv
+__pycache__/
+.ipynb_checkpoints/
